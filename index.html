@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>SARTHAK FOODIES</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>🍔 SARTHAK FOODIES</h1>
+<p>Delicious food delivered to you <br>
+खाओ पीओ मस्त रहो</p>
+</header>
+
+<section class="hero">
+<h2>Order Your Favorite Food</h2>
+<p>Fast Delivery | Fresh Food | Best Price</p>
+</section>
+
+<section class="menu">
+
+<div class="food">
+<img src="pizza images.jfif">
+<h3>Pizza</h3>
+<p>₹200</p>
+<button onclick="addToCart('Pizza',200)">Add to Cart</button>
+</div>
+
+<div class="food">
+<img src="burger images.jfif">
+<h3>Burger</h3>
+<p>₹120</p>
+<button onclick="addToCart('Burger',120)">Add to Cart</button>
+</div>
+
+<div class="food">
+<img src="images.jfif">
+<h3>Pasta</h3>
+<p>₹150</p>
+<button onclick="addToCart('Pasta',150)">Add to Cart</button>
+</div>
+
+<div class="food">
+<img src="sandwich.jfif">
+<h3>Sandwich</h3>
+<p>₹90</p>
+<button onclick="addToCart('Sandwich',90)">Add to Cart</button>
+</div>
+
+<div class="food">
+<img src="french friesimages.jfif">
+<h3>French Fries</h3>
+<p>₹80</p>
+<button onclick="addToCart('Fries',80)">Add to Cart</button>
+</div>
+
+<div class="food">
+<img src="salad images.jfif">
+<h3>Salad</h3>
+<p>₹110</p>
+<button onclick="addToCart('Salad',110)">Add to Cart</button>
+</div>
+
+</section>
+
+<section class="cart">
+
+<h2>🛒 Your Cart</h2>
+
+<ul id="cartItems"></ul>
+
+<h3>Total: ₹<span id="total">0</span></h3>
+
+<!-- <h2>Delivery Address</h2>
+
+<input type="text" placeholder="Full Name"><br><br>
+
+<input type="text" placeholder="Phone Number"><br><br>
+
+<textarea placeholder="Enter Your Address"></textarea><br><br>
+
+<button>Save Address</button> -->
+
+<button onclick="orderNow()">Place Order</button>
+
+</section>
+
+<footer>
+
+<h3>About SARTHAK FOODIES</h3>
+
+<p>SARTHAK FOODIES is an online food ordering website where you can order your favorite meals quickly and easily.</p>
+
+<p>📧 Email: psarthak@gmail.com.com</p>
+
+<p>📞 Contact: +91 6261363602</p>
+
+<p>💬 Support Team: Available 24/7</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
